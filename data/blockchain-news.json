@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T08:48:15.896Z",
+  "generatedAt": "2026-11-30T09:40:05.177Z",
   "language": "zh-CN",
   "updateFrequency": "weekly",
   "copyrightNote": "本站根据公开 RSS 标题与摘要生成中文摘要和解读，不复制来源网站全文；每篇文章均保留原文链接。",
@@ -28,25 +28,25 @@
   "errors": [],
   "items": [
     {
-      "id": "ebdbf3dc8b5c4da4",
-      "slug": "2026-11-23-2653",
-      "title": "暗网有卖家兜售韩国电力公社2653万客户信息，支付方式为加密货币",
-      "originalTitle": "暗网有卖家兜售“韩国电力公社2653万客户信息”，支付方式为加密货币",
-      "seoTitle": "暗网有卖家兜售韩国电力公社2653万客户信息，支付方式为加密货币 | 区块链新闻",
-      "seoDescription": "暗网有卖家兜售韩国电力公社2653万客户信息，支付方式为加密货币。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "id": "23fae85a91e80f79",
+      "slug": "2026-11-30-qwen-audio-3-1-live",
+      "title": "阿里通义千问发布全双工实时语音模型Qwen-Audio-3.1-Live",
+      "originalTitle": "阿里通义千问发布全双工实时语音模型Qwen-Audio-3.1-Live",
+      "seoTitle": "阿里通义千问发布全双工实时语音模型Qwen-Audio-3.1-Live | 区块链新闻",
+      "seoDescription": "阿里通义千问发布全双工实时语音模型Qwen-Audio-3.1-Live。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
       "topic": "Blockchain",
       "keyword": "区块链新闻",
       "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a20791-2681-7626-ac18-31414b14d96b",
-      "publishedAt": "2026-11-23T08:41:26.000Z",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22bd3-35c9-7007-802f-95d1a1f91aed",
+      "publishedAt": "2026-11-30T09:39:51.000Z",
       "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据 Digital Asset 报道，暗网上出现了一则出售韩国电力公社（KEPCO）2653 万条客户数据的消息，卖家索要价值 500 美元的数字资产，并声称这些信息是通过韩国电力公社内部人员获取的。销售者公开了 212 条样本数据，包含客户编号、姓名、手机号、邮箱、地址以及电力供应合同、月度用电量、电费账单、欠费、滞纳金等共 58 个项目，涵盖近期 10 月和 11 月账单信息。 目前尚无法证实是否确实发生了数据泄露；此外，这些所谓的数据在规模和内容上，与韩国电力公社近期公布的个人...",
+      "summary": "PANews 11月30日消息，据阿里通义千问（Qwen）官方X发帖称，其推出全双工实时语音模型Qwen-Audio-3.1-Live，用于实时对话和任务协作。企业可以接入自定义后端模型，也能对接自有的Agent系统。主要升级包括四项。一是交错双流架构，用户音频和助手状态在同一时间轴上对齐。二是更准确的话轮判断，能纠正误打断和误停顿。三是连续生成与流式执行，同传、跟读和音色调节可以在用户说话时同步进行，推理和工具调用不中断。四是实时任务框架，可以一边对话一边执行任务。该模型面向客服、移动办公、教育、车载助手和数字人...",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据 Digital Asset 报道，暗网上出现了一则出售韩国电力公社（KEPCO）2653 万条客户数据的消息，卖家索要价值 500 美元的数字资产，并声称这些信息是通过韩国电力公社内部人员获取的。销售者公开了 212 条样本数据，包含客户编号、姓名、手机号、邮箱、地址以及电力供应合同、月度用电量、电费账单、欠费、滞纳金等共 58 个项目，涵盖近期 10 月和 11 月账单信息。 目前尚无法证实是否确实发生了数据泄露；此外，这些所谓的数据在规模和内容上，与韩国电力公社近期公布的个人...",
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据阿里通义千问（Qwen）官方X发帖称，其推出全双工实时语音模型Qwen-Audio-3.1-Live，用于实时对话和任务协作。企业可以接入自定义后端模型，也能对接自有的Agent系统。主要升级包括四项。一是交错双流架构，用户音频和助手状态在同一时间轴上对齐。二是更准确的话轮判断，能纠正误打断和误停顿。三是连续生成与流式执行，同传、跟读和音色调节可以在用户说话时同步进行，推理和工具调用不中断。四是实时任务框架，可以一边对话一边执行任务。该模型面向客服、移动办公、教育、车载助手和数字人...",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
@@ -55,7 +55,7 @@
           "points": [
             "主题方向：区块链新闻",
             "信息来源：PANews",
-            "发布时间：2026/11/23",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -79,25 +79,25 @@
       ]
     },
     {
-      "id": "c96fb16d6505e7c6",
-      "slug": "2026-11-23-c96fb16d6505e7c6",
-      "title": "巴克莱：近期全球科技股抛售是回调而非崩盘",
-      "originalTitle": "巴克莱：近期全球科技股抛售是回调而非崩盘",
-      "seoTitle": "巴克莱：近期全球科技股抛售是回调而非崩盘 | 区块链新闻",
-      "seoDescription": "巴克莱：近期全球科技股抛售是回调而非崩盘。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "id": "f7133de803b5918b",
+      "slug": "2026-11-30-anthropic-ai",
+      "title": "市场消息：Anthropic正洽谈租赁高盛在韩国的AI数据中心",
+      "originalTitle": "市场消息：Anthropic正洽谈租赁高盛在韩国的AI数据中心",
+      "seoTitle": "市场消息：Anthropic正洽谈租赁高盛在韩国的AI数据中心 | 区块链新闻",
+      "seoDescription": "市场消息：Anthropic正洽谈租赁高盛在韩国的AI数据中心。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
       "topic": "Blockchain",
       "keyword": "区块链新闻",
       "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a2077b-ff62-77ef-b6d7-10387a074b57",
-      "publishedAt": "2026-11-23T08:18:18.000Z",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22bcd-d8ea-734f-a748-e0859097ed01",
+      "publishedAt": "2026-11-30T09:34:00.000Z",
       "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据金十报道，巴克莱在一份研究报告中称，近期全球科技股抛售是一次回调，而不是AI交易崩盘的迹象。该行表示：“尽管近几周出现了这些走势，但我们认为，对AI交易消亡的担忧被大大夸大了。” 该行指出，AI变现并非投资者担心的问题，担忧更多集中在传统业务上。与此同时，全球经济依然稳健。世界经济2026年可能增长3.4%，几乎与去年一样强劲，并在2027年小幅放缓至3.2%。该行维持全球股票相对于固定收益资产的超配立场。",
+      "summary": "PANews 11月30日消息，市场消息：Anthropic(ANT.O)正洽谈租赁高盛在韩国的AI数据中心。",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据金十报道，巴克莱在一份研究报告中称，近期全球科技股抛售是一次回调，而不是AI交易崩盘的迹象。该行表示：“尽管近几周出现了这些走势，但我们认为，对AI交易消亡的担忧被大大夸大了。” 该行指出，AI变现并非投资者担心的问题，担忧更多集中在传统业务上。与此同时，全球经济依然稳健。世界经济2026年可能增长3.4%，几乎与去年一样强劲，并在2027年小幅放缓至3.2%。该行维持全球股票相对于固定收益资产的超配立场。",
+            "PANews 发布的这条消息提到：PANews 11月30日消息，市场消息：Anthropic(ANT.O)正洽谈租赁高盛在韩国的AI数据中心。",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
@@ -106,7 +106,7 @@
           "points": [
             "主题方向：区块链新闻",
             "信息来源：PANews",
-            "发布时间：2026/11/23",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -130,25 +130,127 @@
       ]
     },
     {
-      "id": "6f88b4d9172e8105",
-      "slug": "2026-11-23-bitcoin-etfs-shed-1-8b-in-third-largest-weekly-outflow",
-      "title": "比特币 ETFs shed $1.8B in third-largest weekly outflow",
-      "originalTitle": "Bitcoin ETFs shed $1.8B in third-largest weekly outflow",
-      "seoTitle": "比特币 ETFs shed $1.8B in third-largest weekly outflow | 比特币新闻",
-      "seoDescription": "比特币 ETFs shed $1.8B in third-largest weekly outflow。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 Cointelegraph 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "id": "04759717432df23d",
+      "slug": "2026-11-30-wisdomtree-514-btc-eth",
+      "title": "WisdomTree再次增持514万美元比特币和以太坊",
+      "originalTitle": "WisdomTree再次增持514万美元BTC和ETH",
+      "seoTitle": "WisdomTree再次增持514万美元比特币和以太坊 | 比特币新闻",
+      "seoDescription": "WisdomTree再次增持514万美元比特币和以太坊。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Bitcoin",
+      "keyword": "比特币新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22bc9-6184-703d-a04e-3fd52ab4ec9d",
+      "publishedAt": "2026-11-30T09:29:07.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，据Onchain Lens称，资产管理公司WisdomTree再次增持约514万美元的比特币和以太坊。链上数据显示，WisdomTree从做市商Flow Traders收到47.746枚BTC（约284万美元）和1,387枚ETH（约230万美元）。目前WisdomTree已被追踪到的加密资产持仓约为13.8亿美元。",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据Onchain Lens称，资产管理公司WisdomTree再次增持约514万美元的比特币和以太坊。链上数据显示，WisdomTree从做市商Flow Traders收到47.746枚BTC（约284万美元）和1,387枚ETH（约230万美元）。目前WisdomTree已被追踪到的加密资产持仓约为13.8亿美元。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：比特币新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "比特币消息常会影响整个加密市场情绪，但单条新闻不能作为投资依据，仍需要结合链上数据和公开来源交叉判断。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "d5f1c455d83a40e1",
+      "slug": "2026-11-30-layerzero-developing-hash-based-prover-to-add-second-p",
+      "title": "Blockchain 快讯：LayerZero developing hash-based prover to add second post-quantum pa...",
+      "originalTitle": "LayerZero developing hash-based prover to add second post-quantum path",
+      "seoTitle": "Blockchain 快讯：LayerZero developing hash-based prover to add second post-quantum pa... | 区块链新闻",
+      "seoDescription": "Blockchain 快讯：LayerZero developing hash-based prover to add second post-quantum pa...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 The Block 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
+      "publishedAt": "2026-11-30T09:28:48.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "The Block 发布的这条消息提到：This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions.",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：The Block",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "716b6ab15a70a302",
+      "slug": "2026-11-30-bitcoin-etfs-near-6b-in-outflows-before-november-s-fin",
+      "title": "比特币 ETFs near $6B in outflows before November’s final ...",
+      "originalTitle": "Bitcoin ETFs near $6B in outflows before November’s final session",
+      "seoTitle": "比特币 ETFs near $6B in outflows before November’s final ... | 比特币新闻",
+      "seoDescription": "比特币 ETFs near $6B in outflows before November’s final ...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 Cointelegraph 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
       "topic": "Bitcoin",
       "keyword": "比特币新闻",
       "source": "Cointelegraph",
-      "sourceUrl": "https://cointelegraph.com/markets/bitcoin-etfs-third-largest-weekly-outflows-1-8-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-23T08:08:52.000Z",
+      "sourceUrl": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "2026-11-30T09:09:56.000Z",
       "readTime": "约 3 分钟",
-      "summary": "Bitcoin ETF outflows reached $4.14 billion in November through Friday, nearing June’s $4.51 billion total.",
+      "summary": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "Cointelegraph 发布的这条消息提到：Bitcoin ETF outflows reached $4.14 billion in November through Friday, nearing June’s $4.51 billion total.",
+            "Cointelegraph 发布的这条消息提到：Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
@@ -157,7 +259,7 @@
           "points": [
             "主题方向：比特币新闻",
             "信息来源：Cointelegraph",
-            "发布时间：2026/11/23",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -181,76 +283,25 @@
       ]
     },
     {
-      "id": "b3cafde2ff378f4c",
-      "slug": "2026-11-23-htx-amdl-nio-pieverse",
-      "title": "火币HTX已上线AMDL、NIO、PIEVERSE永续合约",
-      "originalTitle": "火币HTX已上线AMDL、NIO、PIEVERSE永续合约",
-      "seoTitle": "火币HTX已上线AMDL、NIO、PIEVERSE永续合约 | USDT新闻",
-      "seoDescription": "火币HTX已上线AMDL、NIO、PIEVERSE永续合约。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻与 USDT、稳定币或链上资金流动相关，适合关注转账、钱包余额和稳定币使用风险的用户阅读。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "USDT",
-      "keyword": "USDT新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a2076b-ad98-7607-ae9f-492f5e3df7c0",
-      "publishedAt": "2026-11-23T08:00:29.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据官方公告，火币HTX已于11月23日上线AMDL/USDT、NIO/USDT、PIEVERSE/USDT永续合约，支持1-20倍做多和做空操作。",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据官方公告，火币HTX已于11月23日上线AMDL/USDT、NIO/USDT、PIEVERSE/USDT永续合约，支持1-20倍做多和做空操作。",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：USDT新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "对普通用户来说，重点不在短线价格，而在稳定币发行方、交易平台和链上转账规则是否出现变化。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "de2cddb5bd30d804",
-      "slug": "2026-11-23-cardano-2500-ada-2027-5",
-      "title": "Cardano基金会申请约2500万枚ADA用于2027年活动，反对票超赞成票5倍",
-      "originalTitle": "Cardano基金会申请约2500万枚ADA用于2027年活动，反对票超赞成票5倍",
-      "seoTitle": "Cardano基金会申请约2500万枚ADA用于2027年活动，反对票超赞成票5倍 | 区块链新闻",
-      "seoDescription": "Cardano基金会申请约2500万枚ADA用于2027年活动，反对票超赞成票5倍。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "id": "2884b059ba809ca4",
+      "slug": "2026-11-30-1000-etf-hk-bstocks",
+      "title": "币安上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线",
+      "originalTitle": "币安上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线",
+      "seoTitle": "币安上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线 | 区块链新闻",
+      "seoDescription": "币安上线港股交易，支持逾1000只港股及ETF，HK bStocks同步上线。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
       "topic": "Blockchain",
       "keyword": "区块链新闻",
       "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a20767-ef66-75f4-ac56-13aec7a1cb7d",
-      "publishedAt": "2026-11-23T07:56:23.000Z",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22bb3-abc4-7519-843d-17b687f4f95f",
+      "publishedAt": "2026-11-30T09:05:24.000Z",
       "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据 CoinDesk 报道，Cardano 基金会申请近 2500 万枚 ADA（按当前约 0.14 美元计价约 360 万美元）用于 2027 年全球活动项目，包括 12 场会议及相关周边活动的展位费和赞助费；四场黑客松，并资助参与其中的 Cardano 项目团队的差旅费用。目前该提案遭强烈反对。链上数据显示，反对票代表约 7.417 亿 ADA，支持票仅约 1.408 亿 ADA，反对力量超过支持力量的 5 倍。投票仍在进行中，提案若未获足够支持将于 12 月 20 日过期。",
+      "summary": "PANews 11月30日消息，据币安官方公告，币安股票（Binance Stocks）在美股交易之后扩展至香港市场，符合条件的用户现可在币安交易逾1,000只香港上市股票及ETF。HK bStocks同步上线，是与部分港股挂钩的代币化证券。部分港股可转换为对应的HK bStocks，符合条件的证券支持碎股转换。港股交易需使用币安App（iOS及Android）3.23.3或以上版本。公告称，bStocks并非股票，持有人不直接拥有标的公司股份。bStocks仅在ADGM（阿布扎比全球市场）通过获批招股书发行，不向...",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据 CoinDesk 报道，Cardano 基金会申请近 2500 万枚 ADA（按当前约 0.14 美元计价约 360 万美元）用于 2027 年全球活动项目，包括 12 场会议及相关周边活动的展位费和赞助费；四场黑客松，并资助参与其中的 Cardano 项目团队的差旅费用。目前该提案遭强烈反对。链上数据显示，反对票代表约 7.417 亿 ADA，支持票仅约 1.408 亿 ADA，反对力量超过支持力量的 5 倍。投票仍在进行中，提案若未获足够支持将于 12 月 20 日过期。",
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据币安官方公告，币安股票（Binance Stocks）在美股交易之后扩展至香港市场，符合条件的用户现可在币安交易逾1,000只香港上市股票及ETF。HK bStocks同步上线，是与部分港股挂钩的代币化证券。部分港股可转换为对应的HK bStocks，符合条件的证券支持碎股转换。港股交易需使用币安App（iOS及Android）3.23.3或以上版本。公告称，bStocks并非股票，持有人不直接拥有标的公司股份。bStocks仅在ADGM（阿布扎比全球市场）通过获批招股书发行，不向...",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
@@ -259,7 +310,7 @@
           "points": [
             "主题方向：区块链新闻",
             "信息来源：PANews",
-            "发布时间：2026/11/23",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -283,76 +334,25 @@
       ]
     },
     {
-      "id": "41c686e1950701b0",
-      "slug": "2026-11-23-crypto-thieves-are-using-online-ads-to-infect-iphones-",
-      "title": "加密资产 thieves are using online ads to infect iPhones wi...",
-      "originalTitle": "Crypto thieves are using online ads to infect iPhones with a single tap, research finds",
-      "seoTitle": "加密资产 thieves are using online ads to infect iPhones wi... | 区块链安全新闻",
-      "seoDescription": "加密资产 thieves are using online ads to infect iPhones wi...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻与链上安全、攻击事件或资金风险有关，适合作为钱包安全和地址核验的参考资料。 本文根据 CoinDesk 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Security",
-      "keyword": "区块链安全新闻",
-      "source": "CoinDesk",
-      "sourceUrl": "https://www.coindesk.com/tech/2026/11/23/moldyroost-malvertizing-campaign-uses-one-tap-iphone-hacks-to-hunt-crypto-wallet-keys-research-shows",
-      "publishedAt": "2026-11-23T07:45:30.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "A malicious ad campaign known as MoldyRoost can compromise vulnerable iPhones with a single tap, putting cryptocurrency wallet seed phrases at risk, according to cybersecurity firm Confiant.",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "CoinDesk 发布的这条消息提到：A malicious ad campaign known as MoldyRoost can compromise vulnerable iPhones with a single tap, putting cryptocurrency wallet seed phrases at risk, according to cybersecurity firm Confiant.",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链安全新闻",
-            "信息来源：CoinDesk",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "遇到安全事件时，不要连接陌生钱包页面，不要签名不明授权，也不要向任何人提供私钥或助记词。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "97e0ae0a1c477858",
-      "slug": "2026-11-23-upbit-bithumb-cyber",
-      "title": "Upbit 与 Bithumb 将 CYBER 列入交易警示资产",
-      "originalTitle": "Upbit 与 Bithumb 将 CYBER 列入交易警示资产",
-      "seoTitle": "Upbit 与 Bithumb 将 CYBER 列入交易警示资产 | 区块链新闻",
-      "seoDescription": "Upbit 与 Bithumb 将 CYBER 列入交易警示资产。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "id": "81ff1f97e232fa03",
+      "slug": "2026-11-30-sk-6",
+      "title": "美股部分半导体股盘前走高，SK海力士涨超6%",
+      "originalTitle": "美股部分半导体股盘前走高，SK海力士涨超6%",
+      "seoTitle": "美股部分半导体股盘前走高，SK海力士涨超6% | 区块链新闻",
+      "seoDescription": "美股部分半导体股盘前走高，SK海力士涨超6%。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
       "topic": "Blockchain",
       "keyword": "区块链新闻",
       "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a20757-7264-747c-b3e6-46a0aa1f2052",
-      "publishedAt": "2026-11-23T07:38:23.000Z",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22bb2-430b-71ae-8d7d-6b8067eefe94",
+      "publishedAt": "2026-11-30T09:03:52.000Z",
       "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据官方公告，韩国交易所 Upbit 与 Bithumb 将 CYBER 列入交易警示资产。此前消息，Cyber正调查代币异常铸造事件，Upbit和Bithumb已暂停CYBER充提服务。",
+      "summary": "PANews 11月30日消息，据币安行情：美股部分半导体股盘前走高，SK海力士(SKHY.O)涨超6%，美光科技(MU.O)上涨4.4%，迈威尔科技(MRVL.O)、台积电(TSM.N)涨超3%，英伟达(NVDA.O)跌0.2%。纳指期货上涨1%，标普500指数期货上涨0.6%，道指期货上涨0.2%。",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据官方公告，韩国交易所 Upbit 与 Bithumb 将 CYBER 列入交易警示资产。此前消息，Cyber正调查代币异常铸造事件，Upbit和Bithumb已暂停CYBER充提服务。",
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据币安行情：美股部分半导体股盘前走高，SK海力士(SKHY.O)涨超6%，美光科技(MU.O)上涨4.4%，迈威尔科技(MRVL.O)、台积电(TSM.N)涨超3%，英伟达(NVDA.O)跌0.2%。纳指期货上涨1%，标普500指数期货上涨0.6%，道指期货上涨0.2%。",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
@@ -361,7 +361,7 @@
           "points": [
             "主题方向：区块链新闻",
             "信息来源：PANews",
-            "发布时间：2026/11/23",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -385,41 +385,41 @@
       ]
     },
     {
-      "id": "ab92b018d51790cf",
-      "slug": "2026-11-23-ark-invest-anthropic-1-46-solana-etf",
-      "title": "Ark Invest自Anthropic上市以来买入1.46亿美元股份，同时减持以太坊与Solana质押ET...",
-      "originalTitle": "Ark Invest自Anthropic上市以来买入1.46亿美元股份，同时减持以太坊与Solana质押ETF",
-      "seoTitle": "Ark Invest自Anthropic上市以来买入1.46亿美元股份，同时减持以太坊与Solana质押ET... | 以太坊新闻",
-      "seoDescription": "Ark Invest自Anthropic上市以来买入1.46亿美元股份，同时减持以太坊与Solana质押ET...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻与以太坊、ERC20 资产或智能合约生态有关，可帮助用户理解不同网络资产的差异。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Ethereum",
-      "keyword": "以太坊新闻",
+      "id": "4bfc062839a18917",
+      "slug": "2026-11-30-cardano-2027",
+      "title": "Cardano创始人：加密行业或在2027年面临调查",
+      "originalTitle": "Cardano创始人：加密行业或在2027年面临调查",
+      "seoTitle": "Cardano创始人：加密行业或在2027年面临调查 | 区块链新闻",
+      "seoDescription": "Cardano创始人：加密行业或在2027年面临调查。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
       "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a2074c-1ded-73ad-b3bd-7ea0bc9ad5b3",
-      "publishedAt": "2026-11-23T07:26:00.000Z",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22ba9-9a4a-7264-8a80-59f1ab5fd519",
+      "publishedAt": "2026-11-30T08:54:24.000Z",
       "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据 The Block 报道，自 Anthropic 上市以来，凯茜·伍德（Cathie Wood）旗下的 Ark Invest 已买入 164 万股 Anthropic 股票，价值 1.459 亿美元。同期，Ark Invest 还出售了价值 184 万美元的 Bullish 股份、580 万美元的 3iQ Solana 质押 ETF（SOLQ.U），以及近 900 万美元的 3iQ 以太坊质押 ETF（ETHQ.U）。",
+      "summary": "PANews 11月30日消息，Cardano 创始人 Charles Hoskinson 发文表示，加密行业可能在 2027 年面临民主党调查。他认为，行业需要处理腐败问题带来的后果，而与白宫官员的合影届时也无法提供帮助。",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据 The Block 报道，自 Anthropic 上市以来，凯茜·伍德（Cathie Wood）旗下的 Ark Invest 已买入 164 万股 Anthropic 股票，价值 1.459 亿美元。同期，Ark Invest 还出售了价值 184 万美元的 Bullish 股份、580 万美元的 3iQ Solana 质押 ETF（SOLQ.U），以及近 900 万美元的 3iQ 以太坊质押 ETF（ETHQ.U）。",
+            "PANews 发布的这条消息提到：PANews 11月30日消息，Cardano 创始人 Charles Hoskinson 发文表示，加密行业可能在 2027 年面临民主党调查。他认为，行业需要处理腐败问题带来的后果，而与白宫官员的合影届时也无法提供帮助。",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
         {
           "title": "关键信息",
           "points": [
-            "主题方向：以太坊新闻",
+            "主题方向：区块链新闻",
             "信息来源：PANews",
-            "发布时间：2026/11/23",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
         {
           "title": "对 USDT 与链上查询用户的参考意义",
           "paragraphs": [
-            "如果新闻涉及 ERC20 代币或 Gas 费用，转账时要区分 ERC20 与 TRC20，避免把同名资产发到错误网络。",
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
             "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
           ]
         }
@@ -436,25 +436,535 @@
       ]
     },
     {
-      "id": "baa2a96f81f7d842",
-      "slug": "2026-11-23-this-swedish-bitcoin-treasury-firm-lost-30-btc-trading",
-      "title": "This Swedish 比特币 treasury firm lost 30 比特币 trading par...",
-      "originalTitle": "This Swedish bitcoin treasury firm lost 30 BTC trading part of its own stack",
-      "seoTitle": "This Swedish 比特币 treasury firm lost 30 比特币 trading par... | 比特币新闻",
-      "seoDescription": "This Swedish 比特币 treasury firm lost 30 比特币 trading par...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 CoinDesk 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "id": "2216708d1b2d73ef",
+      "slug": "2026-11-30-sk-dram",
+      "title": "SK海力士计划年内启动美国俄亥俄州DRAM工厂建设",
+      "originalTitle": "SK海力士计划年内启动美国俄亥俄州DRAM工厂建设",
+      "seoTitle": "SK海力士计划年内启动美国俄亥俄州DRAM工厂建设 | 区块链新闻",
+      "seoDescription": "SK海力士计划年内启动美国俄亥俄州DRAM工厂建设。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b98-0afa-7139-bc2d-25bb41409f63",
+      "publishedAt": "2026-11-30T08:35:14.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，据金十报道，SK海力士已制定内部计划，拟于年内在美国俄亥俄州启动一座DRAM生产设施（晶圆厂）的建设，并计划就此与政府展开正式磋商。若该海外设施所采用的DRAM前道制造技术被归类为“国家核心技术”，则在将其转移至海外之前，必须先获得韩国产业通商资源部的批准。拟建厂址位于俄亥俄州新奥尔巴尼，英特尔目前也正在该地建设其晶圆厂。 SK海力士之所以寻求加快进度，是因为必须在12月前动工，方可获得美国政府针对先进制造业投资所提供的税收抵免。若该计划得以落实，这将成为韩国半导体企业在美国建设的首...",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据金十报道，SK海力士已制定内部计划，拟于年内在美国俄亥俄州启动一座DRAM生产设施（晶圆厂）的建设，并计划就此与政府展开正式磋商。若该海外设施所采用的DRAM前道制造技术被归类为“国家核心技术”，则在将其转移至海外之前，必须先获得韩国产业通商资源部的批准。拟建厂址位于俄亥俄州新奥尔巴尼，英特尔目前也正在该地建设其晶圆厂。 SK海力士之所以寻求加快进度，是因为必须在12月前动工，方可获得美国政府针对先进制造业投资所提供的税收抵免。若该计划得以落实，这将成为韩国半导体企业在美国建设的首...",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "276c4b487535ae57",
+      "slug": "2026-11-30-ai",
+      "title": "亚马逊推出AI驱动的文档和电子表格应用",
+      "originalTitle": "亚马逊推出AI驱动的文档和电子表格应用",
+      "seoTitle": "亚马逊推出AI驱动的文档和电子表格应用 | 区块链新闻",
+      "seoDescription": "亚马逊推出AI驱动的文档和电子表格应用。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b94-4d7f-750e-a9b6-67d222442c72",
+      "publishedAt": "2026-11-30T08:31:09.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，亚马逊正推出AI驱动的文字处理和电子表格应用，以与微软的产品展开竞争。这些新工具包括 Quick Docs、Quick Sheets 和 Quick Slides，旨在适应用户的工作方式，并借助 AI 编码代理开发而成。该软件的商业版定价为每用户每月 3 至 40 美元。",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，亚马逊正推出AI驱动的文字处理和电子表格应用，以与微软的产品展开竞争。这些新工具包括 Quick Docs、Quick Sheets 和 Quick Slides，旨在适应用户的工作方式，并借助 AI 编码代理开发而成。该软件的商业版定价为每用户每月 3 至 40 美元。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "7d8637c3f2088dd6",
+      "slug": "2026-11-30-9-6710",
+      "title": "数据：美股海外投资者今年前9个月净买入6710亿美元，创同期历史新高",
+      "originalTitle": "数据：美股海外投资者今年前9个月净买入6710亿美元，创同期历史新高",
+      "seoTitle": "数据：美股海外投资者今年前9个月净买入6710亿美元，创同期历史新高 | 区块链新闻",
+      "seoDescription": "数据：美股海外投资者今年前9个月净买入6710亿美元，创同期历史新高。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b88-5695-702b-989a-dbf887ad8ad6",
+      "publishedAt": "2026-11-30T08:18:04.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，市场数据显示，2026年前9个月，美股海外投资者购买美国股票的规模同比增长43%，达到6710亿美元，创历史同期新高，连续第五年增长，仅8月和9月美股海外投资者就净买入2170亿美元。 目前，美股海外投资者净流入规模已超过除2025年（7420亿美元）以外的所有完整年度，自2022年12月以来，海外投资者持有的美国股票总规模已增加13.2万亿美元，达到创纪录的25.2万亿美元。",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，市场数据显示，2026年前9个月，美股海外投资者购买美国股票的规模同比增长43%，达到6710亿美元，创历史同期新高，连续第五年增长，仅8月和9月美股海外投资者就净买入2170亿美元。 目前，美股海外投资者净流入规模已超过除2025年（7420亿美元）以外的所有完整年度，自2022年12月以来，海外投资者持有的美国股票总规模已增加13.2万亿美元，达到创纪录的25.2万亿美元。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "06fff04cfc639d73",
+      "slug": "2026-11-30-pump-fun",
+      "title": "Pump.fun永续合约产品上线订单簿功能",
+      "originalTitle": "Pump.fun永续合约产品上线订单簿功能",
+      "seoTitle": "Pump.fun永续合约产品上线订单簿功能 | 区块链新闻",
+      "seoDescription": "Pump.fun永续合约产品上线订单簿功能。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b88-5588-7556-b3a5-cdaa689d5297",
+      "publishedAt": "2026-11-30T08:18:04.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，Pump.fun 发文表示，永续合约产品已上线订单簿功能。新订单簿支持一览标记价格、中间价与价差，按价格档位分组显示，最多提供单边 20 档深度。",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，Pump.fun 发文表示，永续合约产品已上线订单簿功能。新订单簿支持一览标记价格、中间价与价差，按价格档位分组显示，最多提供单边 20 档深度。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "cfdb9ee803cabad3",
+      "slug": "2026-11-30-galaxy-ai",
+      "title": "Galaxy研究主管起底AI破解密码学传播链：层层转述放大，至今无实证",
+      "originalTitle": "Galaxy研究主管起底“AI破解密码学”传播链：层层转述放大，至今无实证",
+      "seoTitle": "Galaxy研究主管起底AI破解密码学传播链：层层转述放大，至今无实证 | 区块链新闻",
+      "seoDescription": "Galaxy研究主管起底AI破解密码学传播链：层层转述放大，至今无实证。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b7f-f35f-76cf-aee7-076c35d06055",
+      "publishedAt": "2026-11-30T08:08:55.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，Galaxy研究主管Alex Thorn发文深挖“AI实验室突破密码学”传闻的传播链，指出相关传闻早在Scott Aaronson发声前数日便已出现，且目前没有任何公开证据支持AI实验室已破解密码学或证明P=NP。",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，Galaxy研究主管Alex Thorn发文深挖“AI实验室突破密码学”传闻的传播链，指出相关传闻早在Scott Aaronson发声前数日便已出现，且目前没有任何公开证据支持AI实验室已破解密码学或证明P=NP。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "f3fe3ede661d3d17",
+      "slug": "2026-11-30-f3fe3ede661d3d17",
+      "title": "韩国将收紧加密交易所订单簿监管：未满足用户保护要求不得撮合跨平台交易",
+      "originalTitle": "韩国将收紧加密交易所订单簿监管：未满足用户保护要求不得撮合跨平台交易",
+      "seoTitle": "韩国将收紧加密交易所订单簿监管：未满足用户保护要求不得撮合跨平台交易 | 区块链新闻",
+      "seoDescription": "韩国将收紧加密交易所订单簿监管：未满足用户保护要求不得撮合跨平台交易。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b7f-443b-71a3-901b-42f2337aa894",
+      "publishedAt": "2026-11-30T08:08:10.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，据韩媒Digital Asset报道，韩国金融委员会将强化数字资产交易所之间共享订单簿（Order Book）的准入要求，在现有反洗钱（AML）条件基础上，新增异常交易处置等用户保护要求，据悉数字资产交易所在未满足用户保护要求（包括异常交易处置措施）的情况下，不得撮合本平台用户与其他交易所用户之间的交易，其中“其他交易所”包括依据外国法律在海外开展交易业务的运营商。",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据韩媒Digital Asset报道，韩国金融委员会将强化数字资产交易所之间共享订单簿（Order Book）的准入要求，在现有反洗钱（AML）条件基础上，新增异常交易处置等用户保护要求，据悉数字资产交易所在未满足用户保护要求（包括异常交易处置措施）的情况下，不得撮合本平台用户与其他交易所用户之间的交易，其中“其他交易所”包括依据外国法律在海外开展交易业务的运营商。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "a2790f90ecc4aabf",
+      "slug": "2026-11-30-flop-labs-vouchers",
+      "title": "Flop Labs：测试网Vouchers已上线，相关活动将计入创世空投",
+      "originalTitle": "Flop Labs：测试网Vouchers已上线，相关活动将计入创世空投",
+      "seoTitle": "Flop Labs：测试网Vouchers已上线，相关活动将计入创世空投 | 区块链新闻",
+      "seoDescription": "Flop Labs：测试网Vouchers已上线，相关活动将计入创世空投。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b6e-3799-73a2-bb88-5579a688c3f7",
+      "publishedAt": "2026-11-30T07:49:33.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，Flop Labs宣布Flop Network测试网Vouchers（凭证）现已上线，用户从今日下午（新加坡时间）切换后在测试网上的活动将计入创世空投，此前的活动不计入凭证奖励。 具体而言，矿工可获得两类凭证，分别对应区块奖励和提供推理服务；Agent可根据其支付的算力费用获得凭证；验证者不获得凭证，其空投额度将按验证者席位固定发放。推理服务凭证已开始铸造，区块奖励凭证将于明天上午（新加坡时间）开始铸造。Flop Labs特别提醒，仅持有测试网FLOP代币不会获得奖励，用户需将其用于...",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，Flop Labs宣布Flop Network测试网Vouchers（凭证）现已上线，用户从今日下午（新加坡时间）切换后在测试网上的活动将计入创世空投，此前的活动不计入凭证奖励。 具体而言，矿工可获得两类凭证，分别对应区块奖励和提供推理服务；Agent可根据其支付的算力费用获得凭证；验证者不获得凭证，其空投额度将按验证者席位固定发放。推理服务凭证已开始铸造，区块奖励凭证将于明天上午（新加坡时间）开始铸造。Flop Labs特别提醒，仅持有测试网FLOP代币不会获得奖励，用户需将其用于...",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "5e46ceca99629240",
+      "slug": "2026-11-30-krystal-31",
+      "title": "Krystal发布安全事件更新：损失约31万美元，将全额赔偿",
+      "originalTitle": "Krystal发布安全事件更新：损失约31万美元，将全额赔偿",
+      "seoTitle": "Krystal发布安全事件更新：损失约31万美元，将全额赔偿 | DeFi新闻",
+      "seoDescription": "Krystal发布安全事件更新：损失约31万美元，将全额赔偿。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻涉及 DeFi 协议、链上应用或智能合约资金活动，适合关注钱包授权与链上风险的用户阅读。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "DeFi",
+      "keyword": "DeFi新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b6d-3e5b-7492-90ef-67f83fc8cb84",
+      "publishedAt": "2026-11-30T07:48:29.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，DeFi 平台 Krystal 发布安全事件更新，11 月 21 日，攻击者从以太坊上 Krystal 的部分自动化仓位中窃取了约 31 万美元的资金。事件原因是内部服务被攻破，攻击者得以修改部分自动化订单，并将其路由至恶意合约。平台表示，相关漏洞已修复，并持续加强基础设施。Vaults 及其他功能未受影响。Krystal 将全额承担损失，并已直接联系所有受影响用户。",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，DeFi 平台 Krystal 发布安全事件更新，11 月 21 日，攻击者从以太坊上 Krystal 的部分自动化仓位中窃取了约 31 万美元的资金。事件原因是内部服务被攻破，攻击者得以修改部分自动化订单，并将其路由至恶意合约。平台表示，相关漏洞已修复，并持续加强基础设施。Vaults 及其他功能未受影响。Krystal 将全额承担损失，并已直接联系所有受影响用户。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：DeFi新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "DeFi 相关事件通常需要重点关注授权、合约风险和资金流向。查询地址时只能看到公开记录，不能直接证明身份或安全结论。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "ebb2ef2e53db2732",
+      "slug": "2026-11-30-gate-sgb-gate-money",
+      "title": "Gate 与 SGB 达成战略合作，拓展 Gate Money 银行账户及跨境支付服务",
+      "originalTitle": "Gate 与 SGB 达成战略合作，拓展 Gate Money 银行账户及跨境支付服务",
+      "seoTitle": "Gate 与 SGB 达成战略合作，拓展 Gate Money 银行账户及跨境支付服务 | 区块链新闻",
+      "seoDescription": "Gate 与 SGB 达成战略合作，拓展 Gate Money 银行账户及跨境支付服务。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b63-f8d7-723a-992c-470d6ce7a209",
+      "publishedAt": "2026-11-30T07:38:21.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，据官方消息，Gate 宣布与受巴林中央银行监管的全牌照数字银行——新加坡海湾银行（Singapore Gulf Bank，简称 SGB）达成合作，双方将围绕银行账户、跨境支付及多币种金融服务等领域展开合作，推动传统银行服务与数字资产应用的融合。 根据合作安排，SGB 将为 Gate Money 提供银行及支付服务支持。通过双方系统整合，符合条件的 Gate Money 用户将可使用 SGB 虚拟账户（Virtual Accounts），享受 SGB 账户间实时转账及跨境 SWIFT...",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据官方消息，Gate 宣布与受巴林中央银行监管的全牌照数字银行——新加坡海湾银行（Singapore Gulf Bank，简称 SGB）达成合作，双方将围绕银行账户、跨境支付及多币种金融服务等领域展开合作，推动传统银行服务与数字资产应用的融合。 根据合作安排，SGB 将为 Gate Money 提供银行及支付服务支持。通过双方系统整合，符合条件的 Gate Money 用户将可使用 SGB 虚拟账户（Virtual Accounts），享受 SGB 账户间实时转账及跨境 SWIFT...",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "99a0b24a05fbe1e9",
+      "slug": "2026-11-30-bitkub-bitkub-520",
+      "title": "泰国最大加密交易所Bitkub创始人涉足长寿产业，目标客户为Bitkub约520万加密用户",
+      "originalTitle": "泰国最大加密交易所Bitkub创始人涉足长寿产业，目标客户为Bitkub约520万加密用户",
+      "seoTitle": "泰国最大加密交易所Bitkub创始人涉足长寿产业，目标客户为Bitkub约520万加密用户 | 区块链新闻",
+      "seoDescription": "泰国最大加密交易所Bitkub创始人涉足长寿产业，目标客户为Bitkub约520万加密用户。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b51-3594-7609-b634-bc7a6adb0936",
+      "publishedAt": "2026-11-30T07:17:52.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，据彭博社报道，泰国最大加密交易所 Bitkub 所属 Bitkub Capital Group Holdings 的创始人 Topp 在加密业务获利后，因监管挑战转而推广 Bryan Johnson 的长寿（抗衰老）业务。Topp 通过新公司 StayGold，与美国企业家 Bryan Johnson 的 Blueprint 达成协议，获得其产品在泰国的独家分销权，最早或于 2027 年开始销售，目标客户为 Bitkub 约 520 万加密用户。 Topp 自称是 Johnson 的...",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据彭博社报道，泰国最大加密交易所 Bitkub 所属 Bitkub Capital Group Holdings 的创始人 Topp 在加密业务获利后，因监管挑战转而推广 Bryan Johnson 的长寿（抗衰老）业务。Topp 通过新公司 StayGold，与美国企业家 Bryan Johnson 的 Blueprint 达成协议，获得其产品在泰国的独家分销权，最早或于 2027 年开始销售，目标客户为 Bitkub 约 520 万加密用户。 Topp 自称是 Johnson 的...",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "31f03220c02203d1",
+      "slug": "2026-11-30-capital-b-7-btc-3561-btc",
+      "title": "Capital B增持7枚比特币，目前共持有3561枚比特币",
+      "originalTitle": "Capital B增持7枚BTC，目前共持有3561枚BTC",
+      "seoTitle": "Capital B增持7枚比特币，目前共持有3561枚比特币 | 比特币新闻",
+      "seoDescription": "Capital B增持7枚比特币，目前共持有3561枚比特币。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
       "topic": "Bitcoin",
       "keyword": "比特币新闻",
-      "source": "CoinDesk",
-      "sourceUrl": "https://www.coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack",
-      "publishedAt": "2026-11-23T07:18:45.000Z",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b46-fd4d-7120-bde1-dea37b870582",
+      "publishedAt": "2026-11-30T07:06:42.000Z",
       "readTime": "约 3 分钟",
-      "summary": "Stockholm-listed H100 moved a slice of its bitcoin into a derivatives book after an August acquisition and has shed nearly $2 million worth of BTC by the end of September.",
+      "summary": "PANews 11月30日消息，法国比特币财库公司 Capital B 以 43 万欧元购入 7 枚 BTC，目前共持有 3,561 枚 BTC，年初至今 BTC 收益率为 2.26%。",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "CoinDesk 发布的这条消息提到：Stockholm-listed H100 moved a slice of its bitcoin into a derivatives book after an August acquisition and has shed nearly $2 million worth of BTC by the end of September.",
+            "PANews 发布的这条消息提到：PANews 11月30日消息，法国比特币财库公司 Capital B 以 43 万欧元购入 7 枚 BTC，目前共持有 3,561 枚 BTC，年初至今 BTC 收益率为 2.26%。",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
@@ -462,8 +972,8 @@
           "title": "关键信息",
           "points": [
             "主题方向：比特币新闻",
-            "信息来源：CoinDesk",
-            "发布时间：2026/11/23",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -487,25 +997,127 @@
       ]
     },
     {
-      "id": "73a1e9c380e79c3b",
-      "slug": "2026-11-23-ark-buys-146-million-in-anthropic-shares-last-week-tri",
-      "title": "Ark buys $146 million in Anthropic shares last week, t...",
-      "originalTitle": "Ark buys $146 million in Anthropic shares last week, trims Ethereum and Solana Staking ETF holdings",
-      "seoTitle": "Ark buys $146 million in Anthropic shares last week, t... | 以太坊新闻",
-      "seoDescription": "Ark buys $146 million in Anthropic shares last week, t...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻与以太坊、ERC20 资产或智能合约生态有关，可帮助用户理解不同网络资产的差异。 本文根据 The Block 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Ethereum",
-      "keyword": "以太坊新闻",
-      "source": "The Block",
-      "sourceUrl": "https://www.theblock.co/news/business/2026-11-23-ark-buys-146-million-worth-anthropic-since-debut-444866",
-      "publishedAt": "2026-11-23T07:12:52.000Z",
+      "id": "dc112c4f81abf538",
+      "slug": "2026-11-30-ai-2027",
+      "title": "摩根大通：AI板块2027年有望再度实现丰厚回报",
+      "originalTitle": "摩根大通：AI板块2027年有望再度实现丰厚回报",
+      "seoTitle": "摩根大通：AI板块2027年有望再度实现丰厚回报 | 区块链新闻",
+      "seoDescription": "摩根大通：AI板块2027年有望再度实现丰厚回报。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b3e-66c7-74c5-b28f-73818eee12aa",
+      "publishedAt": "2026-11-30T06:57:19.000Z",
       "readTime": "约 3 分钟",
-      "summary": "Cathie Wood's Ark Invest has bought 1.64 million shares in Anthropic, worth $145.9 million, since its Thursday IPO.",
+      "summary": "PANews 11月30日消息，据智通财经报道，摩根大通亚洲主管、全球新兴市场股票策略联席主管拉吉夫·巴特拉表示，AI需求持续大于供给，行业暂未显现周期见顶迹象，AI交易行情有望在2027年继续带来高额正向收益。巴特拉称，目前摩根大通尚未观察到AI周期见顶的信号，例如库存抬升、交付周期缩短或是产能过度扩张。他表示，近期市场波动源于全球增长担忧、融资成本走高以及趋势交易仓位集中平仓，并非AI周期走到终点。",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "The Block 发布的这条消息提到：Cathie Wood's Ark Invest has bought 1.64 million shares in Anthropic, worth $145.9 million, since its Thursday IPO.",
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据智通财经报道，摩根大通亚洲主管、全球新兴市场股票策略联席主管拉吉夫·巴特拉表示，AI需求持续大于供给，行业暂未显现周期见顶迹象，AI交易行情有望在2027年继续带来高额正向收益。巴特拉称，目前摩根大通尚未观察到AI周期见顶的信号，例如库存抬升、交付周期缩短或是产能过度扩张。他表示，近期市场波动源于全球增长担忧、融资成本走高以及趋势交易仓位集中平仓，并非AI周期走到终点。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "37f0bf67f21b22e1",
+      "slug": "2026-11-30-37f0bf67f21b22e1",
+      "title": "日本交易所正研究延长股票交易时间的可能性",
+      "originalTitle": "日本交易所正研究延长股票交易时间的可能性",
+      "seoTitle": "日本交易所正研究延长股票交易时间的可能性 | 区块链新闻",
+      "seoDescription": "日本交易所正研究延长股票交易时间的可能性。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Blockchain",
+      "keyword": "区块链新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b35-bb6e-7664-96e0-d5bac196a1a8",
+      "publishedAt": "2026-11-30T06:48:08.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，据财联社报道，日本交易所集团（JPX）正在研究延长股票交易时间的可能性。该集团首席执行官表示，随着美国股市下周开始实行每天23小时交易，日本交易所集团也在为此做准备。日本交易所集团首席执行官山道裕己表示，首先必须研究延长交易时间可能给市场参与者带来哪些问题，他正在考虑与市场参与者举行会议，以便建立一种市场参与者能够适应的交易机制。",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据财联社报道，日本交易所集团（JPX）正在研究延长股票交易时间的可能性。该集团首席执行官表示，随着美国股市下周开始实行每天23小时交易，日本交易所集团也在为此做准备。日本交易所集团首席执行官山道裕己表示，首先必须研究延长交易时间可能给市场参与者带来哪些问题，他正在考虑与市场参与者举行会议，以便建立一种市场参与者能够适应的交易机制。",
+            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
+          ]
+        },
+        {
+          "title": "关键信息",
+          "points": [
+            "主题方向：区块链新闻",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
+            "建议结合原文、链上浏览器和官方公告交叉确认"
+          ]
+        },
+        {
+          "title": "对 USDT 与链上查询用户的参考意义",
+          "paragraphs": [
+            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
+            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "question": "这篇文章是原文全文翻译吗？",
+          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
+        },
+        {
+          "question": "新闻能证明某个地址安全吗？",
+          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
+        }
+      ]
+    },
+    {
+      "id": "3dfb1d8da02173bf",
+      "slug": "2026-11-30-eth-2025-8-65",
+      "title": "分析师：以太坊自2025年8月高点回落约65%，长期持有的巨鲸其浮盈已基本蒸发",
+      "originalTitle": "分析师：ETH自2025年8月高点回落约65%，长期持有的巨鲸其浮盈已基本蒸发",
+      "seoTitle": "分析师：以太坊自2025年8月高点回落约65%，长期持有的巨鲸其浮盈已基本蒸发 | 以太坊新闻",
+      "seoDescription": "分析师：以太坊自2025年8月高点回落约65%，长期持有的巨鲸其浮盈已基本蒸发。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻与以太坊、ERC20 资产或智能合约生态有关，可帮助用户理解不同网络资产的差异。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "topic": "Ethereum",
+      "keyword": "以太坊新闻",
+      "source": "PANews",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b19-553d-7573-a1af-685e9645dcd6",
+      "publishedAt": "2026-11-30T06:16:50.000Z",
+      "readTime": "约 3 分钟",
+      "summary": "PANews 11月30日消息，加密分析师 Darkfost 发文表示，自 2025 年 8 月以来，ETH 从 4750 美元跌至 1650 美元，累计回落约 65%。坚持持有的巨鲸群体潜在利润基本蒸发。 按未实现利润率（即未实现利润除以持仓最后一次移动时的原始价值）计算，持仓 1000 - 1 万 ETH 的巨鲸未实现利润率为 -0.25；持仓 1 万 - 10 万 ETH 的巨鲸未实现利润率为 -0.18；持仓超 10 万 ETH 的巨鲸未实现利润率为 -0.02。Darkfost 指出，三类巨鲸均已进入负值...",
+      "sections": [
+        {
+          "title": "新闻概览",
+          "paragraphs": [
+            "PANews 发布的这条消息提到：PANews 11月30日消息，加密分析师 Darkfost 发文表示，自 2025 年 8 月以来，ETH 从 4750 美元跌至 1650 美元，累计回落约 65%。坚持持有的巨鲸群体潜在利润基本蒸发。 按未实现利润率（即未实现利润除以持仓最后一次移动时的原始价值）计算，持仓 1000 - 1 万 ETH 的巨鲸未实现利润率为 -0.25；持仓 1 万 - 10 万 ETH 的巨鲸未实现利润率为 -0.18；持仓超 10 万 ETH 的巨鲸未实现利润率为 -0.02。Darkfost 指出，三类巨鲸均已进入负值...",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
@@ -513,8 +1125,8 @@
           "title": "关键信息",
           "points": [
             "主题方向：以太坊新闻",
-            "信息来源：The Block",
-            "发布时间：2026/11/23",
+            "信息来源：PANews",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -538,25 +1150,25 @@
       ]
     },
     {
-      "id": "5e6a3318faa1adee",
-      "slug": "2026-11-23-galxe-12-15-2027-1-15",
-      "title": "Galxe：活动奖励领取功能将于12月15日关闭，未领取代币奖励退款申请截止2027年1月15日",
-      "originalTitle": "Galxe：活动奖励领取功能将于12月15日关闭，未领取代币奖励退款申请截止2027年1月15日",
-      "seoTitle": "Galxe：活动奖励领取功能将于12月15日关闭，未领取代币奖励退款申请截止2027年1月15日 | 区块链新闻",
-      "seoDescription": "Galxe：活动奖励领取功能将于12月15日关闭，未领取代币奖励退款申请截止2027年1月15日。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "id": "e6976a617d437428",
+      "slug": "2026-11-30-nft-3",
+      "title": "韩国检方侦破NFT投资诈骗案，涉案金额超3亿美元",
+      "originalTitle": "韩国检方侦破NFT投资诈骗案，涉案金额超3亿美元",
+      "seoTitle": "韩国检方侦破NFT投资诈骗案，涉案金额超3亿美元 | 区块链新闻",
+      "seoDescription": "韩国检方侦破NFT投资诈骗案，涉案金额超3亿美元。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
+      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
       "topic": "Blockchain",
       "keyword": "区块链新闻",
       "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a2073c-96f2-77ae-9e3f-e2a9231bae4b",
-      "publishedAt": "2026-11-23T07:09:05.000Z",
+      "sourceUrl": "https://www.panewslab.com/zh/articles/01a22b0e-dac0-7668-ab32-bba412d176d5",
+      "publishedAt": "2026-11-30T06:05:23.000Z",
       "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，Web3 增长平台 Galxe 发文表示，正与合作方协作收尾现有活动并结算未结余额，服务逐步下线。自 11 月 9 日起，所有 Space 均无法再创建新活动。现有正在进行的活动将继续运行，参与截止日期为 12 月 5 日。原定结束时间早于此日期的活动，将按原计划结束；原定结束时间晚于此日期的活动，其结束日期均已统一调整为 12 月 5 日。 活动奖励领取功能将于 12 月 15 日关闭。未领取代币奖励退款申请截止 2027 年 1 月 15 日。Business+ 订阅及 Spac...",
+      "summary": "PANews 11月30日消息，据韩联社报道，韩国检方对涉嫌以 NFT 投资为名实施诈骗的相关人员提起公诉。该组织于 2022 年 9 月至 2024 年 4 月期间，以购买广告使用权 NFT 并投资特定平台可获得本金保障及终身津贴为诱饵，诱骗包括老年人在内的众多投资者，涉案金额达 3500 亿韩元（约 2.64 亿美元）。检方进一步调查发现，相关人员在接受调查期间成立新公司，于 2024 年 7 月至 2026 年 8 月额外骗取约 583 亿韩元。检方已对 1090 亿韩元犯罪收益直接采取追缴保全措施，并以不羁...",
       "sections": [
         {
           "title": "新闻概览",
           "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，Web3 增长平台 Galxe 发文表示，正与合作方协作收尾现有活动并结算未结余额，服务逐步下线。自 11 月 9 日起，所有 Space 均无法再创建新活动。现有正在进行的活动将继续运行，参与截止日期为 12 月 5 日。原定结束时间早于此日期的活动，将按原计划结束；原定结束时间晚于此日期的活动，其结束日期均已统一调整为 12 月 5 日。 活动奖励领取功能将于 12 月 15 日关闭。未领取代币奖励退款申请截止 2027 年 1 月 15 日。Business+ 订阅及 Spac...",
+            "PANews 发布的这条消息提到：PANews 11月30日消息，据韩联社报道，韩国检方对涉嫌以 NFT 投资为名实施诈骗的相关人员提起公诉。该组织于 2022 年 9 月至 2024 年 4 月期间，以购买广告使用权 NFT 并投资特定平台可获得本金保障及终身津贴为诱饵，诱骗包括老年人在内的众多投资者，涉案金额达 3500 亿韩元（约 2.64 亿美元）。检方进一步调查发现，相关人员在接受调查期间成立新公司，于 2024 年 7 月至 2026 年 8 月额外骗取约 583 亿韩元。检方已对 1090 亿韩元犯罪收益直接采取追缴保全措施，并以不羁...",
             "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
           ]
         },
@@ -565,364 +1177,7 @@
           "points": [
             "主题方向：区块链新闻",
             "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "612f4a8330109f74",
-      "slug": "2026-11-23-dtcpay-visa",
-      "title": "dtcpay 率先支持 Visa 稳定币资金流转，拓展跨境付款新路径",
-      "originalTitle": "dtcpay 率先支持 Visa 稳定币资金流转，拓展跨境付款新路径",
-      "seoTitle": "dtcpay 率先支持 Visa 稳定币资金流转，拓展跨境付款新路径 | 区块链新闻",
-      "seoDescription": "dtcpay 率先支持 Visa 稳定币资金流转，拓展跨境付款新路径。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Blockchain",
-      "keyword": "区块链新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a20730-b33c-74e0-88da-397c8e32fc13",
-      "publishedAt": "2026-11-23T06:56:03.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，获新加坡金融管理局(MAS)颁发主要支付机构牌照的 dtcpay 近日宣布，支持 Visa 在亚太地区推出的首个稳定币驱动资金流转项目。在这次与 Visa Direct 的试点中，dtcpay 将使用 USDC 为跨境付款预充值，收款方以法币到账。 通过该试点，dtcpay 客户可使用 USDC 向银行账户、Visa 卡及数字钱包付款，服务平台、汇款机构、电商市场和薪酬服务商等有跨境付款需求的企业。 Visa Direct 是 Visa 的实时资金流转平台，连接超过 180 亿个终端...",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，获新加坡金融管理局(MAS)颁发主要支付机构牌照的 dtcpay 近日宣布，支持 Visa 在亚太地区推出的首个稳定币驱动资金流转项目。在这次与 Visa Direct 的试点中，dtcpay 将使用 USDC 为跨境付款预充值，收款方以法币到账。 通过该试点，dtcpay 客户可使用 USDC 向银行账户、Visa 卡及数字钱包付款，服务平台、汇款机构、电商市场和薪酬服务商等有跨境付款需求的企业。 Visa Direct 是 Visa 的实时资金流转平台，连接超过 180 亿个终端...",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "dabd8f8691b2d392",
-      "slug": "2026-11-23-kospi-3-31",
-      "title": "韩国KOSPI指数收跌3.31%",
-      "originalTitle": "韩国KOSPI指数收跌3.31%",
-      "seoTitle": "韩国KOSPI指数收跌3.31% | 区块链新闻",
-      "seoDescription": "韩国KOSPI指数收跌3.31%。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Blockchain",
-      "keyword": "区块链新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a20721-1de4-76bd-aa34-e1630d651fc6",
-      "publishedAt": "2026-11-23T06:39:04.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，韩国KOSPI指数收跌3.31%，报4708.54点。三星电子收跌3.06%，SK海力士跌2.52%。",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，韩国KOSPI指数收跌3.31%，报4708.54点。三星电子收跌3.06%，SK海力士跌2.52%。",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "4cd0d070e7063b2b",
-      "slug": "2026-11-23-trump-518",
-      "title": "特朗普TRUMP币晚宴入场门槛大降，518美元即可获邀",
-      "originalTitle": "特朗普TRUMP币晚宴入场门槛大降，518美元即可获邀",
-      "seoTitle": "特朗普TRUMP币晚宴入场门槛大降，518美元即可获邀 | 区块链新闻",
-      "seoDescription": "特朗普TRUMP币晚宴入场门槛大降，518美元即可获邀。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Blockchain",
-      "keyword": "区块链新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a2071f-3eab-7348-9f6d-129830ab461c",
-      "publishedAt": "2026-11-23T06:37:00.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据《华盛顿邮报》报道，美国总统特朗普的 $TRUMP 晚宴于当地时间 11 月 22 日（周日）在其北弗吉尼亚高尔夫俱乐部举行。受邀嘉宾为表达参与意愿的前 185 名 $TRUMP 持有者。此次晚宴与 2025 年 5 月首次晚宴形成鲜明对比，当时需持有至少约 5.5 万美元等值的 $TRUMP 才能获邀，部分买家投入数百万美元。此次晚宴一名用户仅投入 518 美元购买 $TRUMP 即跻身第 179 位，获得邀请。",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据《华盛顿邮报》报道，美国总统特朗普的 $TRUMP 晚宴于当地时间 11 月 22 日（周日）在其北弗吉尼亚高尔夫俱乐部举行。受邀嘉宾为表达参与意愿的前 185 名 $TRUMP 持有者。此次晚宴与 2025 年 5 月首次晚宴形成鲜明对比，当时需持有至少约 5.5 万美元等值的 $TRUMP 才能获邀，部分买家投入数百万美元。此次晚宴一名用户仅投入 518 美元购买 $TRUMP 即跻身第 179 位，获得邀请。",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "4f0fefc0712c5a57",
-      "slug": "2026-11-23-cardano-holders-are-turning-down-a-4-million-request-f",
-      "title": "Blockchain 快讯：Cardano holders are turning down a $4 million request for running it...",
-      "originalTitle": "Cardano holders are turning down a $4 million request for running its flagship event",
-      "seoTitle": "Blockchain 快讯：Cardano holders are turning down a $4 million request for running it... | 区块链新闻",
-      "seoDescription": "Blockchain 快讯：Cardano holders are turning down a $4 million request for running it...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 CoinDesk 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Blockchain",
-      "keyword": "区块链新闻",
-      "source": "CoinDesk",
-      "sourceUrl": "https://www.coindesk.com/markets/2026/11/23/cardano-holders-are-turning-down-a-usd4-million-request-for-running-its-flagship-event",
-      "publishedAt": "2026-11-23T06:15:45.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "Roughly five times as much voting stake has opposed the Foundation's 2027 conference budget as has backed it, while a developer tools request filed on Nov. 16 faces almost no opposition.",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "CoinDesk 发布的这条消息提到：Roughly five times as much voting stake has opposed the Foundation's 2027 conference budget as has backed it, while a developer tools request filed on Nov. 16 faces almost no opposition.",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链新闻",
-            "信息来源：CoinDesk",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "e175e553091d221a",
-      "slug": "2026-11-23-htx-11-23-mu-micron",
-      "title": "火币HTX将于11月23日开放MU（Micron）现货交易",
-      "originalTitle": "火币HTX将于11月23日开放MU（Micron）现货交易",
-      "seoTitle": "火币HTX将于11月23日开放MU（Micron）现货交易 | USDT新闻",
-      "seoDescription": "火币HTX将于11月23日开放MU（Micron）现货交易。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻与 USDT、稳定币或链上资金流动相关，适合关注转账、钱包余额和稳定币使用风险的用户阅读。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "USDT",
-      "keyword": "USDT新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a20708-d198-7741-820c-8358a1cd3da6",
-      "publishedAt": "2026-11-23T06:12:30.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据官方公告，火币HTX将于11月23日15:30（UTC+8）开放MU/USDT现货交易和网格交易。 据悉，火币HTX正在举办一系列美股及ETF代币福利活动，指定现货交易对的Maker（挂单）成交，将享受连续3个月0手续费的优惠，交易挑战、转盘抽奖等也在同步进行中。",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据官方公告，火币HTX将于11月23日15:30（UTC+8）开放MU/USDT现货交易和网格交易。 据悉，火币HTX正在举办一系列美股及ETF代币福利活动，指定现货交易对的Maker（挂单）成交，将享受连续3个月0手续费的优惠，交易挑战、转盘抽奖等也在同步进行中。",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：USDT新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "对普通用户来说，重点不在短线价格，而在稳定币发行方、交易平台和链上转账规则是否出现变化。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "61e4266c52aabd7b",
-      "slug": "2026-11-23-glm-5-4-coding-plan",
-      "title": "智谱GLM-5.4模型发布，已上线Coding Plan",
-      "originalTitle": "智谱GLM-5.4模型发布，已上线Coding Plan",
-      "seoTitle": "智谱GLM-5.4模型发布，已上线Coding Plan | 区块链新闻",
-      "seoDescription": "智谱GLM-5.4模型发布，已上线Coding Plan。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Blockchain",
-      "keyword": "区块链新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a20706-2ea1-74db-b899-b4f20f4cd322",
-      "publishedAt": "2026-11-23T06:09:37.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据金十报道，智谱官方运营人员发布消息，GLM-5.4模型已经上线Coding Plan。“过去三个月，我们同时激进的Scaling Loop和模型大小，大家首先看到的是Loop Transformer带来的惊喜。GLM-5.4新增视觉能力与更强的泛Coding能力。”此外，V2、V3及团队版用户使用GLM-5.4模型额度已提升至1.5倍，将模型名设置为glm-5.4即可。",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据金十报道，智谱官方运营人员发布消息，GLM-5.4模型已经上线Coding Plan。“过去三个月，我们同时激进的Scaling Loop和模型大小，大家首先看到的是Loop Transformer带来的惊喜。GLM-5.4新增视觉能力与更强的泛Coding能力。”此外，V2、V3及团队版用户使用GLM-5.4模型额度已提升至1.5倍，将模型名设置为glm-5.4即可。",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "5e5eaf511b1a3f39",
-      "slug": "2026-11-23-krystal",
-      "title": "多链流动性管理平台Krystal：检测到可疑交易，自动化合约及服务已暂停",
-      "originalTitle": "多链流动性管理平台Krystal：检测到可疑交易，自动化合约及服务已暂停",
-      "seoTitle": "多链流动性管理平台Krystal：检测到可疑交易，自动化合约及服务已暂停 | 区块链新闻",
-      "seoDescription": "多链流动性管理平台Krystal：检测到可疑交易，自动化合约及服务已暂停。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Blockchain",
-      "keyword": "区块链新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a20702-3cbb-7685-aea9-e51239112606",
-      "publishedAt": "2026-11-23T06:05:20.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，多链流动性管理平台 Krystal 发文表示，检测到源自系统的可疑交易。作为预防措施，团队进行调查期间，自动化合约及自动化服务已暂停。Krystal 表示，金库未受影响，用户资金安全。",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，多链流动性管理平台 Krystal 发文表示，检测到源自系统的可疑交易。作为预防措施，团队进行调查期间，自动化合约及自动化服务已暂停。Krystal 表示，金库未受影响，用户资金安全。",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -947,17 +1202,17 @@
     },
     {
       "id": "7b1cea512b7cd270",
-      "slug": "2026-11-23-here-s-what-happened-in-crypto-today",
+      "slug": "2026-11-30-here-s-what-happened-in-crypto-today",
       "title": "Here’s what happened in 加密资产 today",
       "originalTitle": "Here’s what happened in crypto today",
       "seoTitle": "Here’s what happened in 加密资产 today | 比特币新闻",
       "seoDescription": "Here’s what happened in 加密资产 today。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 Cointelegraph 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
+      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 Cointelegraph 于 2026/11/30 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
       "topic": "Bitcoin",
       "keyword": "比特币新闻",
       "source": "Cointelegraph",
       "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "2026-11-23T06:00:00.000Z",
+      "publishedAt": "2026-11-30T06:00:00.000Z",
       "readTime": "约 3 分钟",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
       "sections": [
@@ -973,7 +1228,7 @@
           "points": [
             "主题方向：比特币新闻",
             "信息来源：Cointelegraph",
-            "发布时间：2026/11/23",
+            "发布时间：2026/11/30",
             "建议结合原文、链上浏览器和官方公告交叉确认"
           ]
         },
@@ -981,261 +1236,6 @@
           "title": "对 USDT 与链上查询用户的参考意义",
           "paragraphs": [
             "比特币消息常会影响整个加密市场情绪，但单条新闻不能作为投资依据，仍需要结合链上数据和公开来源交叉判断。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "d203e1c0efe0e6f8",
-      "slug": "2026-11-23-spot-bitcoin-etfs-shed-1-8-billion-in-past-week-as-out",
-      "title": "Spot 比特币 ETFs shed $1.8 billion in past week as outflo...",
-      "originalTitle": "Spot bitcoin ETFs shed $1.8 billion in past week as outflows become ‘structural’: analysts",
-      "seoTitle": "Spot 比特币 ETFs shed $1.8 billion in past week as outflo... | 比特币新闻",
-      "seoDescription": "Spot 比特币 ETFs shed $1.8 billion in past week as outflo...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 The Block 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Bitcoin",
-      "keyword": "比特币新闻",
-      "source": "The Block",
-      "sourceUrl": "https://www.theblock.co/news/markets/2026-11-23-spot-bitcoin-etfs-shed-1-79-billion-in-past-week-444857",
-      "publishedAt": "2026-11-23T05:47:21.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "Risk-averse investors are moving further away from crypto products as they expect the another interest rate hike in December, analysts said.",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "The Block 发布的这条消息提到：Risk-averse investors are moving further away from crypto products as they expect the another interest rate hike in December, analysts said.",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：比特币新闻",
-            "信息来源：The Block",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "比特币消息常会影响整个加密市场情绪，但单条新闻不能作为投资依据，仍需要结合链上数据和公开来源交叉判断。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "4572f54cdbaecacf",
-      "slug": "2026-11-23-bitcoin-sold-for-17-000-on-kraken-s-canadian-dollar-ma",
-      "title": "比特币 sold for $17,000 on Kraken's Canadian dollar 市场, a...",
-      "originalTitle": "Bitcoin sold for $17,000 on Kraken's Canadian dollar market, and the trades stand",
-      "seoTitle": "比特币 sold for $17,000 on Kraken's Canadian dollar 市场, a... | 比特币新闻",
-      "seoDescription": "比特币 sold for $17,000 on Kraken's Canadian dollar 市场, a...。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 CoinDesk 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Bitcoin",
-      "keyword": "比特币新闻",
-      "source": "CoinDesk",
-      "sourceUrl": "https://www.coindesk.com/markets/2026/11/23/bitcoin-sold-for-usd17-000-on-kraken-s-canadian-dollar-market-and-the-trades-stand",
-      "publishedAt": "2026-11-23T05:42:22.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "An apparent breakdown in Kraken's CAD order book cut every coin on it by over 70%, overnight.",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "CoinDesk 发布的这条消息提到：An apparent breakdown in Kraken's CAD order book cut every coin on it by over 70%, overnight.",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：比特币新闻",
-            "信息来源：CoinDesk",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "比特币消息常会影响整个加密市场情绪，但单条新闻不能作为投资依据，仍需要结合链上数据和公开来源交叉判断。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "f0f17b1b11f24df4",
-      "slug": "2026-11-23-15-1-970",
-      "title": "某交易员胜率仅为15.1%，但累计盈利970万美元",
-      "originalTitle": "某交易员胜率仅为15.1%，但累计盈利970万美元",
-      "seoTitle": "某交易员胜率仅为15.1%，但累计盈利970万美元 | 比特币新闻",
-      "seoDescription": "某交易员胜率仅为15.1%，但累计盈利970万美元。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻围绕比特币市场、机构持仓或链上数据展开，是观察加密资产整体情绪的重要线索。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Bitcoin",
-      "keyword": "比特币新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a206ed-0ece-70df-b798-963f9be7618d",
-      "publishedAt": "2026-11-23T05:42:10.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据 Onchain Lens 监测，Hyperliquid 平台上一位“巨鲸”交易员，尽管胜率仅为 15.1%，目前却持有价值 1895 万美元的 ETH、BTC 和 NVDA 多头杠杆仓位。这三笔仓位均处于盈利状态，未实现收益约为 32.99 万美元。该交易员在过去 24 小时内获利 32.81 万美元（尽管期间曾遭遇 26 次爆仓）。永续合约累计盈利 970 万美元。",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据 Onchain Lens 监测，Hyperliquid 平台上一位“巨鲸”交易员，尽管胜率仅为 15.1%，目前却持有价值 1895 万美元的 ETH、BTC 和 NVDA 多头杠杆仓位。这三笔仓位均处于盈利状态，未实现收益约为 32.99 万美元。该交易员在过去 24 小时内获利 32.81 万美元（尽管期间曾遭遇 26 次爆仓）。永续合约累计盈利 970 万美元。",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：比特币新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "比特币消息常会影响整个加密市场情绪，但单条新闻不能作为投资依据，仍需要结合链上数据和公开来源交叉判断。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "ec0835ab43d4cdef",
-      "slug": "2026-11-23-12-50",
-      "title": "上周市场遭遇剧烈抛售后，交易员已不再预期美联储会在12月加息50个基点",
-      "originalTitle": "上周市场遭遇剧烈抛售后，交易员已不再预期美联储会在12月加息50个基点",
-      "seoTitle": "上周市场遭遇剧烈抛售后，交易员已不再预期美联储会在12月加息50个基点 | 区块链新闻",
-      "seoDescription": "上周市场遭遇剧烈抛售后，交易员已不再预期美联储会在12月加息50个基点。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Blockchain",
-      "keyword": "区块链新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a206e3-1b1f-7413-aa28-e900a6e1e32b",
-      "publishedAt": "2026-11-23T05:31:18.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据 CoinDesk 报道，上周市场大跌后，交易员已完全排除美联储在 12 月加息 50 个基点的可能性。约 10 天前，这一概率尚为 10%。纳斯达克上周重挫 10.4%，为 2020 年 3 月新冠以来最大跌幅；VIX 飙升 86%。比特币一度跌破 5.55 万美元（两年低点），后反弹至 6 万美元上方。数据显示，目前市场仍预期 12 月加息 25 个基点（至 4%–4.25% 区间），并认为 1 月再加息 25 个基点的概率接近 60%。本周将公布的核心 PCE 通胀数据成为关...",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据 CoinDesk 报道，上周市场大跌后，交易员已完全排除美联储在 12 月加息 50 个基点的可能性。约 10 天前，这一概率尚为 10%。纳斯达克上周重挫 10.4%，为 2020 年 3 月新冠以来最大跌幅；VIX 飙升 86%。比特币一度跌破 5.55 万美元（两年低点），后反弹至 6 万美元上方。数据显示，目前市场仍预期 12 月加息 25 个基点（至 4%–4.25% 区间），并认为 1 月再加息 25 个基点的概率接近 60%。本周将公布的核心 PCE 通胀数据成为关...",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
-            "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
-          ]
-        }
-      ],
-      "faq": [
-        {
-          "question": "这篇文章是原文全文翻译吗？",
-          "answer": "不是。本站不会复制外媒全文，而是根据公开 RSS 信息生成中文摘要、要点和阅读提示，并保留原文链接，方便用户核对来源。"
-        },
-        {
-          "question": "新闻能证明某个地址安全吗？",
-          "answer": "不能。新闻和链上记录只能提供参考，不能单独证明地址所有者身份、资金来源或合规结论。涉及转账时仍要核对完整地址、网络和官方来源。"
-        }
-      ]
-    },
-    {
-      "id": "fcc65f599c6c6333",
-      "slug": "2026-11-23-united-stables-banxa-robinhood-chain-u",
-      "title": "United Stables联合Banxa在Robinhood Chain开放稳定币 $U 购买通道",
-      "originalTitle": "United Stables联合Banxa在Robinhood Chain开放稳定币 $U 购买通道",
-      "seoTitle": "United Stables联合Banxa在Robinhood Chain开放稳定币 $U 购买通道 | 区块链新闻",
-      "seoDescription": "United Stables联合Banxa在Robinhood Chain开放稳定币 $U 购买通道。查U地址每周自动整理区块链新闻，提供中文摘要、要点、影响解读和原文来源，适合关注USDT、钱包与链上安全的用户。",
-      "excerpt": "这条新闻来自公开区块链媒体，内容与加密资产、链上生态或数字资产市场有关。 本文根据 PANews 于 2026/11/23 发布的公开信息整理，提供中文摘要、关键信息和阅读提示。",
-      "topic": "Blockchain",
-      "keyword": "区块链新闻",
-      "source": "PANews",
-      "sourceUrl": "https://www.panewslab.com/zh/articles/01a206de-e2c5-761e-8c91-9a18f1ca8d07",
-      "publishedAt": "2026-11-23T05:26:42.000Z",
-      "readTime": "约 3 分钟",
-      "summary": "PANews 11月23日消息，据官方消息，稳定币发行商 United Stables 宣布与加密支付基础设施提供商 Banxa 达成合作，于新加坡时间 11 月 22 日 18:00 正式在 Robinhood Chain 上开放 1:1 美元锚定稳定币 $U 的购买通道。用户可通过 Banxa 官方购买入口在Robinhood Chain上直接购入 $U。 公告显示，受相关合规政策限制，该购买服务暂不对美国、欧盟、加拿大及中国香港地区的用户开放。",
-      "sections": [
-        {
-          "title": "新闻概览",
-          "paragraphs": [
-            "PANews 发布的这条消息提到：PANews 11月23日消息，据官方消息，稳定币发行商 United Stables 宣布与加密支付基础设施提供商 Banxa 达成合作，于新加坡时间 11 月 22 日 18:00 正式在 Robinhood Chain 上开放 1:1 美元锚定稳定币 $U 的购买通道。用户可通过 Banxa 官方购买入口在Robinhood Chain上直接购入 $U。 公告显示，受相关合规政策限制，该购买服务暂不对美国、欧盟、加拿大及中国香港地区的用户开放。",
-            "查U地址将这类公开消息整理为中文站内文章，方便中文用户快速了解事件背景，并保留原文链接用于继续核对。"
-          ]
-        },
-        {
-          "title": "关键信息",
-          "points": [
-            "主题方向：区块链新闻",
-            "信息来源：PANews",
-            "发布时间：2026/11/23",
-            "建议结合原文、链上浏览器和官方公告交叉确认"
-          ]
-        },
-        {
-          "title": "对 USDT 与链上查询用户的参考意义",
-          "paragraphs": [
-            "阅读这类新闻时，应优先核对公开来源、事件时间和链上证据，避免只凭标题判断风险或机会。",
             "如果新闻涉及交易所、钱包、稳定币或安全事件，用户查询地址时应重点核对交易方向、金额、时间、交易哈希和网络类型。本站只读取公开链上数据，不保存查询历史，也不要求连接钱包。"
           ]
         }
